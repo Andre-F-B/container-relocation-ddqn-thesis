@@ -3,7 +3,6 @@ File: train_agent.py
 Description: Defines the function that trains an agent for a given bay size
 Author: André Fontanez Bravo
 Created: 2024-12-09
-Dependencies: 
 """
 
 import os
